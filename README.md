@@ -6,12 +6,25 @@ against Herdr App 0.1.21.
 
 ## Install
 
-For this local repository, copy `layouts/skogix-terminals.{json,svg}` and
-`mods/skogix-terminals-prefix/` into the corresponding folders under
-your Herdr home (`HERDR_APP_HOME`, or `~/.config/herdr-app` by default).
-Merge the single `layout:skogix-terminals` section from this repo's
-`keys.json` into your existing keys file. If you have no keys file, copy
-this one. Then select **Skogix Terminals** in Settings → Look, or run:
+Install Herdr App and mise on the new machine, then run these commands
+from the repository:
+
+```sh
+mise trust
+mise install python
+mise run install
+```
+
+Mise provisions the Python runtime for the installer. The install task uses
+`HERDR_APP_HOME` when set and otherwise uses `~/.config/herdr-app`. It
+copies the package files and merges the layout's Ctrl+Space shortcut.
+It can be run again with the same package version and stops if it finds
+a different file at a package path or a conflicting shortcut.
+
+To try the install in a separate directory, run
+`HERDR_APP_HOME="$(mktemp -d)" mise run install`.
+
+With Herdr App open, select **Skogix Terminals** in Settings → Look, or run:
 
 ```sh
 herdr-app do layout.switch '{"name":"skogix-terminals"}'
@@ -33,5 +46,5 @@ subdirectory per package, each with its own `mods/`, `layouts/` and
 optional `keys.json`.
 
 ```sh
-herdr-app check mods/skogix-terminals-prefix
+mise run check
 ```
