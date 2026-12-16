@@ -1,0 +1,5 @@
+{
+  "layout:skogix-terminals": {
+    "ctrl-space": "mod.open:skogix-terminals-prefix"
+  }
+}
