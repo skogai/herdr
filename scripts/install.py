@@ -85,7 +85,7 @@ def main():
     for path, contents in destinations.items():
         write_file(path, contents)
 
-    print(f"Skogix Terminals is installed in {home}")
+    print(f"Skogix layouts are installed in {home}")
 
 
 if __name__ == "__main__":

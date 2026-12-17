@@ -1,8 +1,16 @@
 # Herdr setups
 
-Skogix Terminals packages a personal Terminals layout with rounded pane
-frames, a compact tab bar and a Ctrl+Space prefix menu. It was prepared
-against Herdr App 0.1.21.
+Two personal layouts for Herdr App 0.1.21, each with a Ctrl+Space prefix menu:
+
+- **Skogix** (`skogix`): the herdr TUI's shape. Spaces and agents sidebar,
+  tab bar, framed panes, Files/Changes panel, Omarchy's theme. Built only
+  from Herdr's shipped mods plus `skogix-prefix`. Keys (`layout:skogix`):
+  `ctrl-space` prefix, `alt-hjkl` focus, `alt-shift-hjkl` resize.
+- **Skogix Terminals** (`skogix-terminals`): Terminals with rounded pane
+  frames and a compact tab bar.
+
+Herdr App itself is not installed here: it comes from Herdr's own installer
+(on Omarchy, `omarchy-install-ai-herdr`) and updates itself.
 
 ## Install
 
@@ -27,7 +35,7 @@ To try the install in a separate directory, run
 With Herdr App open, select **Skogix Terminals** in Settings → Look, or run:
 
 ```sh
-herdr-app do layout.switch '{"name":"skogix-terminals"}'
+herdr-app do layout.switch --name skogix
 ```
 
 Omarchy Mod Manager discovers GitHub repositories with the `herdr-mod`

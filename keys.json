@@ -1,4 +1,35 @@
 {
+  "layout:skogix": {
+    "ctrl-space": "mod.open:skogix-prefix",
+    "alt-h": "pane.go:left",
+    "alt-j": "pane.go:down",
+    "alt-k": "pane.go:up",
+    "alt-l": "pane.go:right",
+    "alt-shift-h": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "left"
+      }
+    },
+    "alt-shift-j": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "down"
+      }
+    },
+    "alt-shift-k": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "up"
+      }
+    },
+    "alt-shift-l": {
+      "command": "pane.resize",
+      "args": {
+        "direction": "right"
+      }
+    }
+  },
   "layout:skogix-terminals": {
     "ctrl-space": "mod.open:skogix-terminals-prefix"
   }
