@@ -7,4 +7,4 @@ run = "python scripts/install.py"
 
 [tasks.check]
 description = "Check the prefix mod with Herdr App"
-run = "herdr-app check mods/skogix-terminals-prefix"
+run = ["herdr-app check mods/skogix-terminals-prefix", "herdr-app check mods/skogix-prefix"]

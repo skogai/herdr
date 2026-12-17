@@ -8,6 +8,11 @@ from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
 PACKAGE_FILES = (
+    "layouts/skogix.json",
+    "mods/skogix-prefix/bindings.js",
+    "mods/skogix-prefix/main.js",
+    "mods/skogix-prefix/mod.json",
+    "mods/skogix-prefix/README.md",
     "layouts/skogix-terminals.json",
     "layouts/skogix-terminals.svg",
     "mods/skogix-terminals-prefix/bindings.js",
