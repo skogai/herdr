@@ -1,8 +1,13 @@
 [tools]
 python = "3.14.11"
 
+[tasks.install-app]
+description = "Install Herdr App and herdr-core with Herdr's installer, if missing"
+run = "sh scripts/install-app.sh"
+
 [tasks.install]
-description = "Install Skogix Terminals into your Herdr App home"
+description = "Install Herdr App if missing, then the Skogix layouts into your Herdr App home"
+depends = ["install-app"]
 run = "python scripts/install.py"
 
 [tasks.check]
