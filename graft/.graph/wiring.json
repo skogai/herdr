@@ -1,0 +1,561 @@
+{
+  "meta": {
+    "version": 1,
+    "nodeCount": 20,
+    "edgeCount": 41,
+    "languages": [
+      "javascript",
+      "python"
+    ],
+    "scopes": [
+      {
+        "prefix": "",
+        "label": "",
+        "markers": []
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "id": "mods/skogix-prefix/bindings.js",
+      "name": "bindings.js",
+      "kind": "file",
+      "path": "mods/skogix-prefix/bindings.js",
+      "span": "L1-L38",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d19c21a66b56ff4da6ce56180c39136c1c7084dd0c4387f414e4b341fef2b5da",
+      "chars": 1577,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-prefix/bindings.js#bindingFor",
+      "name": "bindingFor",
+      "kind": "function",
+      "path": "mods/skogix-prefix/bindings.js",
+      "span": "L25-L37",
+      "signature": "function bindingFor(event)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "293e428c13f4ff2efdba8a09a3f51264fc21410ea03dacefae043d7df15f2570",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-prefix/main.js",
+      "name": "main.js",
+      "kind": "file",
+      "path": "mods/skogix-prefix/main.js",
+      "span": "L1-L43",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4c304cf4819db8291115e6d0799946b697a078d2971965a2fcb9084c4a77e330",
+      "chars": 1657,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-prefix/main.js#Prefix",
+      "name": "Prefix",
+      "kind": "class",
+      "path": "mods/skogix-prefix/main.js",
+      "span": "L6-L42",
+      "signature": "class Prefix extends View",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "d57b9fa3dc78334c81f9111387e2be60ddbd6f12d3ec2e0b44e865dca240a945",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-prefix/main.js#Prefix.activate",
+      "name": "activate",
+      "kind": "method",
+      "path": "mods/skogix-prefix/main.js",
+      "span": "L16-L19",
+      "signature": "activate(binding)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "028fb412fc3d932c5f82949219feefe068ba5f25d352e16ccd9c341052094fa4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-prefix/main.js#Prefix.dismiss",
+      "name": "dismiss",
+      "kind": "method",
+      "path": "mods/skogix-prefix/main.js",
+      "span": "L12-L14",
+      "signature": "dismiss()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7f1e67e3afb1e01543cb9e485ecaceeb591684895e3e38df50ce299ba12f10af",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-prefix/main.js#Prefix.init",
+      "name": "init",
+      "kind": "method",
+      "path": "mods/skogix-prefix/main.js",
+      "span": "L7-L10",
+      "signature": "init(_props, cx)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a92ce1c8ff83d954c61819c2c87c1dae236c0a48351ab1864aad4b68c3a047cd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-prefix/main.js#Prefix.render",
+      "name": "render",
+      "kind": "method",
+      "path": "mods/skogix-prefix/main.js",
+      "span": "L21-L41",
+      "signature": "render()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "06d1a1cff852e707bd9bf2be8d248411ea1c1bda9b7ecaadafd709ca72cd154b",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/bindings.js",
+      "name": "bindings.js",
+      "kind": "file",
+      "path": "mods/skogix-terminals-prefix/bindings.js",
+      "span": "L1-L36",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "0fa90fb8aab610546ed73508037f452e30d12695d59348c2284a7d5fce8171bc",
+      "chars": 1433,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/bindings.js#bindingFor",
+      "name": "bindingFor",
+      "kind": "function",
+      "path": "mods/skogix-terminals-prefix/bindings.js",
+      "span": "L23-L35",
+      "signature": "function bindingFor(event)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "293e428c13f4ff2efdba8a09a3f51264fc21410ea03dacefae043d7df15f2570",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/main.js",
+      "name": "main.js",
+      "kind": "file",
+      "path": "mods/skogix-terminals-prefix/main.js",
+      "span": "L1-L43",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1940688c805042eb0f9dce6db175c9d89f2c6a91d0bcc2dbff4b2df9cb9fa798",
+      "chars": 1667,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "name": "Prefix",
+      "kind": "class",
+      "path": "mods/skogix-terminals-prefix/main.js",
+      "span": "L6-L42",
+      "signature": "class Prefix extends View",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "c5645523332f8276a7a640e44e46b6b288e36c20f0c6128402a3ab53fc789fd3",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/main.js#Prefix.activate",
+      "name": "activate",
+      "kind": "method",
+      "path": "mods/skogix-terminals-prefix/main.js",
+      "span": "L16-L19",
+      "signature": "activate(binding)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "028fb412fc3d932c5f82949219feefe068ba5f25d352e16ccd9c341052094fa4",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/main.js#Prefix.dismiss",
+      "name": "dismiss",
+      "kind": "method",
+      "path": "mods/skogix-terminals-prefix/main.js",
+      "span": "L12-L14",
+      "signature": "dismiss()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "7f1e67e3afb1e01543cb9e485ecaceeb591684895e3e38df50ce299ba12f10af",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/main.js#Prefix.init",
+      "name": "init",
+      "kind": "method",
+      "path": "mods/skogix-terminals-prefix/main.js",
+      "span": "L7-L10",
+      "signature": "init(_props, cx)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "a92ce1c8ff83d954c61819c2c87c1dae236c0a48351ab1864aad4b68c3a047cd",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "mods/skogix-terminals-prefix/main.js#Prefix.render",
+      "name": "render",
+      "kind": "method",
+      "path": "mods/skogix-terminals-prefix/main.js",
+      "span": "L21-L41",
+      "signature": "render()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "5941a886d6a4cf7d58125bfdc9904cdeff9a439bb2fbf3a753f759cb8dd978a7",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null,
+      "owner": "Prefix"
+    },
+    {
+      "id": "scripts/install.py",
+      "name": "install.py",
+      "kind": "file",
+      "path": "scripts/install.py",
+      "span": "L1-L94",
+      "signature": null,
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "1779209188d5206cb3a2682a4179deae73f5c0bef50e2891d0f1a4ee8bf1985b",
+      "chars": 2947,
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "scripts/install.py#main",
+      "name": "main",
+      "kind": "function",
+      "path": "scripts/install.py",
+      "span": "L64-L86",
+      "signature": "def main()",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "4a8d6c25b0652351c785509eff56381748673fdc5b61350b4526494accd6aa24",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "scripts/install.py#merge_keys",
+      "name": "merge_keys",
+      "kind": "function",
+      "path": "scripts/install.py",
+      "span": "L22-L47",
+      "signature": "def merge_keys(destination)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "233279bb3ae6eadb81c2fe43517fe324708a7a48d636f3e6ef515bfe7e57d271",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    },
+    {
+      "id": "scripts/install.py#write_file",
+      "name": "write_file",
+      "kind": "function",
+      "path": "scripts/install.py",
+      "span": "L50-L61",
+      "signature": "def write_file(path, contents)",
+      "exported": true,
+      "origin": "ast",
+      "body_hash": "b829018a71518de179066ebb589263469c6d3d7f906efbc7ceefecff9a73de62",
+      "summary_state": "pending",
+      "summary": null,
+      "crux": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "mods/skogix-prefix/bindings.js",
+      "target": "mods/skogix-prefix/bindings.js#bindingFor",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js",
+      "target": "mods/skogix-prefix/main.js#Prefix",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js",
+      "target": "gpui-base",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js",
+      "target": "gpui-kit",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js",
+      "target": "herdr",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js",
+      "target": "mods/skogix-prefix/bindings.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix",
+      "target": "mods/skogix-prefix/main.js#Prefix.activate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix",
+      "target": "mods/skogix-prefix/main.js#Prefix.dismiss",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix",
+      "target": "mods/skogix-prefix/main.js#Prefix.init",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix",
+      "target": "mods/skogix-prefix/main.js#Prefix.render",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix",
+      "target": "View",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix.activate",
+      "target": "mods/skogix-prefix/main.js#Prefix.dismiss",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix.render",
+      "target": "mods/skogix-prefix/bindings.js#bindingFor",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix.render",
+      "target": "mods/skogix-prefix/main.js#Prefix.activate",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-prefix/main.js#Prefix.render",
+      "target": "mods/skogix-prefix/main.js#Prefix.dismiss",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/bindings.js",
+      "target": "mods/skogix-terminals-prefix/bindings.js#bindingFor",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js",
+      "target": "gpui-base",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js",
+      "target": "gpui-kit",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js",
+      "target": "herdr",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js",
+      "target": "mods/skogix-terminals-prefix/bindings.js",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.activate",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.dismiss",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.init",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.render",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix",
+      "target": "View",
+      "relation": "extends",
+      "confidence": "inferred"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix.activate",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.dismiss",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix.render",
+      "target": "mods/skogix-terminals-prefix/bindings.js#bindingFor",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix.render",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.activate",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "mods/skogix-terminals-prefix/main.js#Prefix.render",
+      "target": "mods/skogix-terminals-prefix/main.js#Prefix.dismiss",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "scripts/install.py#main",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "scripts/install.py#main",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "scripts/install.py#merge_keys",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "scripts/install.py#write_file",
+      "relation": "contains",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "json",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "os",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "pathlib",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "sys",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py",
+      "target": "tempfile",
+      "relation": "imports",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py#main",
+      "target": "scripts/install.py#merge_keys",
+      "relation": "calls",
+      "confidence": "extracted"
+    },
+    {
+      "source": "scripts/install.py#main",
+      "target": "scripts/install.py#write_file",
+      "relation": "calls",
+      "confidence": "extracted"
+    }
+  ]
+}
