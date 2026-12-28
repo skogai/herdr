@@ -9,6 +9,13 @@ Two personal layouts for Herdr App 0.1.21, each with a Ctrl+Space prefix menu:
 - **Skogix Terminals** (`skogix-terminals`): Terminals with rounded pane
   frames and a compact tab bar.
 
+Where [Steer](https://github.com/dmthepm/steer) is installed too, the prefix menu
+also has `s` (its deck in a floating window), `d` (Quick Dump) and `Shift+S` (the
+Steer layout and back), and the menu opens in Steer's layout. Steer installs its own
+mods, layout and themes with `steer init --herdr-mods`; this package adds only the
+menu entries and the `layout:steer` and `mod:steer` keys from Steer's `keys.json`.
+Steer's `global` keys are left out: `ctrl-shift-s` and `ctrl-shift-y` are in use.
+
 Herdr App itself is not installed here: it comes from Herdr's own installer
 (on Omarchy, `omarchy-install-ai-herdr`) and updates itself.
 
@@ -26,8 +33,9 @@ mise run install
 Mise provisions the Python runtime for the installer. The install task uses
 `HERDR_APP_HOME` when set and otherwise uses `~/.config/herdr-app`. It
 copies the package files and merges the layout's Ctrl+Space shortcut.
-It can be run again with the same package version and stops if it finds
-a different file at a package path or a conflicting shortcut.
+It can be run again and replaces files from an older version of this
+repository. It stops if a package file was edited by hand or a shortcut
+conflicts.
 
 To try the install in a separate directory, run
 `HERDR_APP_HOME="$(mktemp -d)" mise run install`.
@@ -55,4 +63,5 @@ optional `keys.json`.
 
 ```sh
 mise run check
+mise run test
 ```

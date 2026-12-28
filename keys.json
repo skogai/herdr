@@ -32,5 +32,17 @@
   },
   "layout:skogix-terminals": {
     "ctrl-space": "mod.open:skogix-terminals-prefix"
+  },
+  "layout:steer": {
+    "ctrl-space": "mod.open:skogix-prefix",
+    "ctrl-shift-s": "steer-tabs.toggle_mode",
+    "ctrl-shift-d": "steer-tabs.open_dump",
+    "ctrl-shift-i": "steer-tabs.toggle_drawer",
+    "ctrl-shift-a": "steer-tabs.open_actions",
+    "ctrl-shift-y": "steer-tabs.open_system"
+  },
+  "mod:steer": {
+    "shift-enter": "steer.coding",
+    "escape": "steer.back"
   }
 }

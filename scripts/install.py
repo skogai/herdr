@@ -2,6 +2,7 @@
 
 import json
 import os
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -19,6 +20,15 @@ PACKAGE_FILES = (
     "mods/skogix-terminals-prefix/main.js",
     "mods/skogix-terminals-prefix/mod.json",
 )
+
+
+def is_older_version(relative, contents):
+    """Whether contents is a version of the package file that this repository once had."""
+    blob = subprocess.run(["git", "hash-object", "--no-filters", "--stdin"], cwd=REPO, input=contents, capture_output=True)
+    log = subprocess.run(
+        ["git", "log", "--format=", "--raw", "--no-abbrev", "--", relative], cwd=REPO, capture_output=True
+    )
+    return blob.returncode == 0 and log.returncode == 0 and blob.stdout.strip() in log.stdout.split()
 
 
 def merge_keys(destination):
@@ -74,8 +84,11 @@ def main():
         except FileNotFoundError:
             destinations[destination] = source
         else:
-            if current != source:
+            if current == source:
+                continue
+            if not is_older_version(relative, current):
                 raise ValueError(f"{destination} already exists with different contents")
+            destinations[destination] = source
 
     key_file = home / "keys.json"
     merged = merge_keys(key_file)
