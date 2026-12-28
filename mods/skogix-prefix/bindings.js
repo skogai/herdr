@@ -17,6 +17,10 @@ export const bindings = [
   ["P", "Previous workspace", "space.prev"],
   ["N", "Next workspace", "space.next"],
   ["?", "Keyboard help", "app.help"],
+  // Steer: main.js runs the "steer:" ones, and hides all three where Steer is not installed.
+  ["s", "Steer deck", "mod.open", { name: "steer" }],
+  ["d", "Steer: Quick Dump", "steer:dump"],
+  ["S", "Steer layout / back", "steer:layout"],
   ["v", "LazyVim which-key", "mod.open", { name: "lazyvim-whichkey" }],
   ["m", "agenttrail Map panel", "layout.toggle", { id: "agenttrail" }],
   ...Array.from({ length: 9 }, (_, i) => [String(i + 1), `Tab ${i + 1}`, "tab.select", { index: i + 1 }]),
